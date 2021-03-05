@@ -4,7 +4,7 @@
 pip install sito-io
 ```
 
-## Casting a file seamlessly to a local file 
+## Casting a remote file seamlessly to a local file 
 
 ```python
 import json
@@ -32,6 +32,13 @@ print(data[:2])
  {'userId': 1,
   'id': 2,
   'title': 'qui est esse',
-  'body': 'est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla'}]"""
+  'body': 'est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla'}]
+"""
 
+# This LocalResource has a file:// scheme URI and a local path
+local_reso.uri
+'file:///var/folders/wp/kcxqg3tx3sg5cyl2sq9hw6qh0000gn/T/tmpn3fbcw9h'
+
+local_reso.path()
+# PosixPath('/var/folders/wp/kcxqg3tx3sg5cyl2sq9hw6qh0000gn/T/tmpn3fbcw9h')
 ```
